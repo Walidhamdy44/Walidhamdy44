@@ -1,6 +1,6 @@
 <h1 align="center">Hi there 👋</h1>
 <h1 align="center">I'm <span style="color:#4caf50;">WALID HAMDY</span></h1>
-<h3 align="center">A Passionate Frontend Developer | React.js & React Native Specialist</h3>
+<h3 align="center">A Passionate Fullstack Developer | React.js & React Native Specialist</h3>
 
 <p align="center">
   <a href="https://walidhamdy.vercel.app/" target="_blank"><img src="https://img.shields.io/badge/Portfolio-Visit%20Now-blue?style=for-the-badge" alt="Portfolio Badge"/></a>
